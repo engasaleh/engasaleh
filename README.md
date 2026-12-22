@@ -57,7 +57,7 @@ Building scalable cloud infrastructure, automating workflows, and delivering rel
   <img width="12"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-plain.svg" height="40"/>
   <img width="12"/>
-  <img src="https://cdn.simpleicons.org/amazonaws/FF9900" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original.svg" height="40"/>
   <img width="12"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg" height="40"/>
   <img width="12"/>
